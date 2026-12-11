@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Billboard Hot 100 | Artist Rankings</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <nav class="navigation">
+            <a href="index.html" class="logo">BILLBOARD <span>100</span></a>
+
+            <div class="nav-links">
+                <a href="index.html" class="active">Visualization</a>
+                <a href="documentation.html">Documentation</a>
+            </div>
+        </nav>
+
+        <section class="hero">
+
+            <h1>
+                The artists who<br>
+                <span>made chart history.</span>
+            </h1>
+
+            <p class="hero-description">
+                Exploring the artists who appeared most often on the
+                Billboard Hot 100 over the last 20 years.
+            </p>
+
+            <a href="#visualization" class="hero-link">
+                Explore the rankings ↓
+            </a>
+
+        </section>
+
+        <div class="hero-decoration"></div>
+
+    </header>
+
+
+    <main>
+
+        <section class="intro-section" id="visualization">
+
+            <p class="section-label">THE RESEARCH QUESTION</p>
+
+            <h2>
+                Which artists have appeared most often on the
+                Billboard Hot 100 in the last 20 years?
+            </h2>
+
+            <p class="intro-description">
+                This visualization compares artists based on their total
+                weekly appearances on the Billboard Hot 100. Each chart
+                entry represents one weekly appearance.
+            </p>
+
+        </section>
+
+
+        <section class="chart-card">
+
+            <div class="chart-header">
+
+                <div>
+                    <p class="chart-label">01 / ARTIST RANKINGS</p>
+
+                    <h2>Top 10 artists</h2>
+
+                    <p class="chart-subtitle">
+                        Artists with the highest number of weekly chart appearances.
+                    </p>
+                </div>
+
+                <div class="chart-period">
+                    <span>TIME PERIOD</span>
+                    <strong id="date-range">Loading dates...</strong>
+                </div>
+
+            </div>
+
+
+            <div class="chart-divider"></div>
+
+
+            <div class="chart-summary">
+                <div>
+                    <span class="summary-number" id="record-count">—</span>
+                    <span class="summary-label">Chart entries analyzed</span>
+                </div>
+
+                <div>
+                    <span class="summary-number" id="artist-count">—</span>
+                    <span class="summary-label">Artists analyzed</span>
+                </div>
+            </div>
+
+
+            <div id="artist-chart" class="chart-container">
+                <p class="loading-message">Loading Billboard chart data...</p>
+            </div>
+
+
+            <div class="chart-footer">
+                <span class="legend-dot"></span>
+                <span>Weekly chart appearances</span>
+
+                <p>Hover over a bar to see the exact number.</p>
+            </div>
+
+        </section>
+
+
+        <section class="insight-section">
+
+            <div class="insight-icon">✦</div>
+
+            <div>
+                <p class="section-label">ABOUT THIS VISUALIZATION</p>
+
+                <h2>Understanding the rankings</h2>
+
+                <p>
+                    The chart ranks artists according to the number of
+                    weekly Billboard Hot 100 entries. A higher count means an artist
+                    appeared on the chart more frequently during the
+                    selected 20-year period.
+                </p>
+            </div>
+
+        </section>
+
+
+        <section class="documentation-link">
+
+            <div>
+                <p class="section-label">EXPLORE THE PROCESS</p>
+
+                <h2>Behind the data</h2>
+
+                <p>
+                    Learn more about the dataset, research question,
+                    design decisions, and discoveries behind this project.
+                </p>
+            </div>
+
+            <a href="documentation.html" class="button-link">
+                View documentation →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>Billboard Hot 100 Data Visualization · 2026</p>
+    </footer>
+
+
+    <div id="tooltip" class="tooltip"></div>
+
+
+    <!-- D3.js library -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+
+    <!-- Project JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

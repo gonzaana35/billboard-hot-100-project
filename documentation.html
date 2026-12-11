@@ -1,0 +1,420 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Project Documentation | Billboard Hot 100</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="site-header documentation-header">
+
+        <nav class="navigation">
+            <a href="index.html" class="logo">BILLBOARD <span>100</span></a>
+
+            <div class="nav-links">
+                <a href="index.html">Visualization</a>
+                <a href="documentation.html" class="active">Documentation</a>
+            </div>
+        </nav>
+
+        <section class="hero documentation-hero">
+
+            <h1>
+                From music history<br>
+                <span>to data stories.</span>
+            </h1>
+
+            <p class="hero-description">
+                Exploring the design process, dataset, and insights
+                behind the Billboard Hot 100 visualization.
+            </p>
+
+            <a href="index.html" class="hero-link">
+                Return to visualization ↑
+            </a>
+
+        </section>
+
+        <div class="hero-decoration"></div>
+
+    </header>
+
+
+    <main class="documentation-main">
+
+
+        <!-- 01 PROJECT OVERVIEW -->
+
+        <section class="doc-section">
+
+            <p class="section-label">01 / PROJECT OVERVIEW</p>
+
+            <h2>About the project</h2>
+
+            <p>
+                This project explores historical Billboard Hot 100 chart
+                data to identify the artists who appeared most frequently
+                over the last 20 years.
+            </p>
+
+            <p>
+                Using D3.js, I created an interactive horizontal bar chart
+                that compares the total number of weekly chart appearances
+                for the top 10 artists.
+            </p>
+
+        </section>
+
+
+        <!-- 02 DATASET -->
+
+        <section class="doc-section">
+
+            <p class="section-label">02 / DATASET</p>
+
+            <h2>Understanding the data</h2>
+
+            <p>
+                The project uses the historical Billboard Hot 100 dataset,
+                which contains weekly chart information dating back to
+                August 1958.
+            </p>
+
+            <p>
+                The dataset includes the following attributes:
+            </p>
+
+            <div class="attribute-grid">
+
+                <div class="attribute-item">
+                    <strong>chart_date</strong>
+                    <span>Date of the weekly chart.</span>
+                </div>
+
+                <div class="attribute-item">
+                    <strong>rank</strong>
+                    <span>Song's position on the chart.</span>
+                </div>
+
+                <div class="attribute-item">
+                    <strong>title</strong>
+                    <span>Song title.</span>
+                </div>
+
+                <div class="attribute-item">
+                    <strong>artist</strong>
+                    <span>Artist credit associated with the song.</span>
+                </div>
+
+                <div class="attribute-item">
+                    <strong>last_week</strong>
+                    <span>Song's previous chart position.</span>
+                </div>
+
+                <div class="attribute-item">
+                    <strong>peak_pos</strong>
+                    <span>Highest chart position reached.</span>
+                </div>
+
+                <div class="attribute-item">
+                    <strong>weeks_on_chart</strong>
+                    <span>Total weeks the song appeared on the chart.</span>
+                </div>
+
+            </div>
+
+            <p class="note">
+                For this visualization, the main attributes used are
+                chart_date and artist.
+            </p>
+
+        </section>
+
+
+        <!-- 03 RESEARCH QUESTION -->
+
+        <section class="doc-section">
+
+            <p class="section-label">03 / RESEARCH QUESTION</p>
+
+            <h2>Question guiding the visualization</h2>
+
+            <div class="question-card">
+
+                <span>THE CENTRAL QUESTION</span>
+
+                <h3>
+                    Which artists have appeared most often on the
+                    Billboard Hot 100 in the last 20 years?
+                </h3>
+
+            </div>
+
+            <p>
+                The goal was to identify which artists have maintained
+                the strongest presence on the Billboard Hot 100 over
+                the selected period.
+            </p>
+
+            <p>
+                To answer this question, I counted the number of weekly
+                chart entries associated with each artist and ranked
+                the artists by their total appearances.
+            </p>
+
+            <p>
+                The 20-year period is determined using the latest
+                available chart date in the dataset.
+            </p>
+
+        </section>
+
+
+        <!-- 04 DESIGN PROCESS -->
+
+        <section class="doc-section">
+
+            <p class="section-label">04 / DESIGN PROCESS</p>
+
+            <h2>From initial ideas to final design</h2>
+
+            <p>
+            When I initially started doing research about the dataset 
+            I wanted to utilize for my final project, I knew that I 
+            wanted to something related to music because that's something that I love.
+            Once I found the dataset and reviewed its content, I decided that the best
+            way to showcase the data was using a bar chart. In my initial sketch, I utilized a 
+            vertical bar chart, but after changing things a bit I decided against it. That's why the horizontal
+                bar chart was selected because it makes rankings and
+                differences between values easy to understand.
+            </p>
+
+            <h3>Initial sketch</h3>
+
+            <p>
+                The initial sketch helped establish the chart layout,
+                including artist labels, bars, and numerical values.
+            </p>
+
+            <div class="sketch-placeholder">
+
+                <img src="images/initial_sketch.jpg"
+                alt="Initial sketch of the Billboard Hot 100 visualization"
+                class="documentation-image">
+
+            </div>
+
+
+            <h3>Final design sketch</h3>
+
+            <p>
+                The final design introduced a more polished layout,
+                consistent spacing, and a purple color palette.
+            </p>
+
+            <div class="sketch-placeholder">
+
+              
+
+                <img src="images/final chart.png"
+                 alt="Final sketch of the Billboard Hot 100 visualization"
+                class="documentation-image">
+
+            </div>
+
+        </section>
+
+
+        <!-- 05 DESIGN DECISIONS -->
+
+        <section class="doc-section">
+
+            <p class="section-label">05 / DESIGN DECISIONS</p>
+
+            <h2>Why a horizontal bar chart?</h2>
+
+            <p>
+                A horizontal bar chart provides a straightforward way
+                to compare the number of weekly appearances across
+                different artists.
+            </p>
+
+            <div class="decision-list">
+
+                <div class="decision-item">
+                    <span class="decision-number">01</span>
+
+                    <div>
+                        <h3>Visual comparison</h3>
+
+                        <p>
+                            The length of each bar represents an artist's
+                            total weekly chart appearances, making
+                            differences easy to identify.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="decision-item">
+                    <span class="decision-number">02</span>
+
+                    <div>
+                        <h3>Ranking</h3>
+
+                        <p>
+                            Artists are sorted from highest to lowest
+                            to highlight the top performers.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="decision-item">
+                    <span class="decision-number">03</span>
+
+                    <div>
+                        <h3>Color palette</h3>
+
+                        <p>
+                            Purple and lavender create a consistent
+                            visual identity while keeping the chart
+                            easy to read.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="decision-item">
+                    <span class="decision-number">04</span>
+
+                    <div>
+                        <h3>Interactivity</h3>
+
+                        <p>
+                            Hovering over a bar displays the artist's
+                            exact number of weekly chart appearances.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 06 FINDINGS -->
+
+        <section class="doc-section">
+
+            <p class="section-label">06 / FINDINGS</p>
+
+            <h2>What did the data reveal?</h2>
+
+            <p>
+                The final visualization identifies the 10 artists with
+                the highest number of weekly Billboard Hot 100 appearances
+                during the selected 20-year period.
+            </p>
+
+            <p>
+                The results also demonstrate how frequently an artist
+                can appear on the chart over an extended period,
+                providing a different perspective from simply looking
+                at the number of number-one hits.
+            </p>
+
+             <p>
+                I was honestly impressed to see all the artists that were in the 
+                top 10 list. Most of them have created some of the most iconic 
+                music so it made sense to see them there. 
+            </p>
+
+           
+
+        </section>
+
+
+        <!-- 07 VIDEO PRESENTATION -->
+
+        <section class="doc-section">
+
+            <p class="section-label">07 / PROJECT PRESENTATION</p>
+
+            <h2>Walkthrough and explanation</h2>
+
+            <p>
+                The video presentation provides an overview of the
+                research question, dataset, design process, and
+                final visualization.
+            </p>
+
+            <p>
+                It also demonstrates how to interact with the chart
+                and explains the main findings.
+            </p>
+
+            <div class="video-placeholder">
+
+                <div class="video-container">
+            <iframe
+                src="https://www.youtube.com/embed/tDHWZr6yGcU"
+                title="Billboard Hot 100 Visualization Walkthrough"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 08 CONCLUSION -->
+
+        <section class="doc-section conclusion-section">
+
+            <p class="section-label">08 / CONCLUSION</p>
+
+            <h2>Turning music history into a data story</h2>
+
+            <p>
+                This project demonstrates how historical music chart
+                data can be transformed into an accessible and
+                interactive visualization.
+            </p>
+
+            <p>
+                By focusing on weekly chart appearances, the
+                visualization highlights artists who have maintained
+                a consistent presence on the Billboard Hot 100 over
+                the last two decades.
+            </p>
+
+        </section>
+
+
+    </main>
+
+
+    <footer>
+        <p>Billboard Hot 100 Data Visualization · 2026</p>
+        <p>
+            <a href="index.html">Return to visualization</a>
+        </p>
+    </footer>
+
+
+</body>
+</html>
